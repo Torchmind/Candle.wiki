@@ -1,0 +1,1 @@
+This page documents the Candle file format specification in version **1.0.0 Alpha 1**. If you are searching for a newer specification please refer to the [Specification](Specification) page.
