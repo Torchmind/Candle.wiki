@@ -54,7 +54,8 @@ null    | ```null```         | Empty node (undefined type)
 string  | ```"The answer"``` | Strings
 
 ## Array
-Arrays may contain any type of value type. If an array does not contain any value it's value type is assumed to be ```null```. An array may additionally contain any number of ```null```-Elements regardless of it's outer type.
+Arrays may contain any type of value type. If an array does not contain any value it's value type is assumed to be ```null```. An array may additionally contain any number of ```null```-Elements regardless of it's outer type
+Note: Arrays may contain an extra comma (",") at the end of their value list.
 
 ## Boolean
 Booleans may either have the value ```true``` or ```false```. ```null``` values are interpreted as ```false``` when accessed from the API.
