@@ -69,7 +69,16 @@ Floating point numbers are declared based on the [Java specification](http://doc
 Null values express the existence of a node (and thus shall not cause implementations like the object mapper to re-define their values with default assignments when saving) but an empty value. The implementation is allowed to specify whether a null value is valid in the specific context it is used in.
 
 ## String
-Strings are quoted values that **may include newlines** and any other character that can be expressed with the chosen file encoding.
+Strings are quoted values that **may include newlines** and any other character that can be expressed with the chosen file encoding. To reduce problems caused by special characters in some encodings Candle also supports the following escape sequences:
+
+Sequence      | Purpose
+------------- | -------
+\b            | Backspace Control Character
+\f            | Form Feed Control Character
+\n            | Newline
+\r            | Carriage Return
+\t            | Horizontal Tab
+\u[0-9A-F]{4} | Unicode Character
 
 # Additional notes
 * Defining a value twice in the same context shall overwrite the previously known value
