@@ -40,10 +40,12 @@ property | Key-Value assignment
 # Value Types
 The following value types are available within property assignments:
 
-Type    | Example        | Intended Purpose
-------- | -------------- | -------------------------------------------------
-array   | ```[21, 42]``` | Listing of multiple elements of the **same** type
-boolean | ```true```     | Boolean values (true or false)
-float   | ```3.14```     | Floating point integers
-integer | ```42```       | Integers
-null    | ```null```     | Empty node (undefined type)
+Type    | Example            | Intended Purpose
+------- | ------------------ | -------------------------------------------------
+array   | ```[21, 42]```     | Listing of multiple elements of the **same** type
+boolean | ```true```         | Boolean values (true or false)
+enum    | ```THE_ANSWER```   | Choice of pre-defined values (see Java Enums)
+float   | ```3.14```         | Floating point integers
+integer | ```42```           | Integers
+null    | ```null```         | Empty node (undefined type)
+string  | ```"The answer"``` | Strings
