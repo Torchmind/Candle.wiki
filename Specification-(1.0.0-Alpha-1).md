@@ -60,7 +60,7 @@ Arrays may contain any type of value type. If an array does not contain any valu
 Booleans may either have the value ```true``` or ```false```. ```null``` values are interpreted as ```false``` when accessed from the API.
 
 ## Enum
-Enums are defined by **unquoted** values that follow the [identifier specification](#Identifiers).
+Enums are defined by **unquoted** values that follow the [identifier specification](#Identifiers). Additionally enum values *must be* exclusively UPPERCASE.
 
 ## Float
 Floating point numbers are declared based on the [Java specification](http://docs.oracle.com/javase/specs/jls/se7/html/jls-4.html#jls-4.2.3) for floating point numbers. The bounds of these floating point numbers may be defined by the implementation. Floating point values may also be expressed using the scientific notation (for example: ```3.30e23```).
@@ -70,6 +70,9 @@ Null values express the existence of a node (and thus shall not cause implementa
 
 ## String
 Strings are quoted values that **may include newlines** and any other character that can be expressed with the chosen file encoding.
+
+# Additional notes
+* Defining a value twice in the same context shall overwrite the previously known value
 
 # Example File containing all elements
 ```candle
