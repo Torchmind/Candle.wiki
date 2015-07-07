@@ -49,3 +49,21 @@ float   | ```3.14```         | Floating point integers
 integer | ```42```           | Integers
 null    | ```null```         | Empty node (undefined type)
 string  | ```"The answer"``` | Strings
+
+## Array
+Arrays may contain any type of value type. If an array does not contain any value it's value type is assumed to be ```null```. An array may additionally contain any number of ```null```-Elements regardless of it's outer type.
+
+## Boolean
+Booleans may either have the value ```true``` or ```false```. ```null``` values are interpreted as ```false``` when accessed from the API.
+
+## Enum
+Enums are defined by **unquoted** values that follow the [identifier specification](#Identifiers).
+
+## Float
+Floating point numbers are declared based on the [Java specification](http://docs.oracle.com/javase/specs/jls/se7/html/jls-4.html#jls-4.2.3) for floating point numbers. The bounds of these floating point numbers may be defined by the implementation. Floating point values may also be expressed using the scientific notation (for example: ```3.30e23```).
+
+## Null
+Null values express the existence of a node (and thus shall not cause implementations like the object mapper to re-define their values with default assignments when saving) but an empty value. The implementation is allowed to specify whether a null value is valid in the specific context it is used in.
+
+## String
+Strings are quoted values that **may include newlines** and any other character that can be expressed with the chosen file encoding.
