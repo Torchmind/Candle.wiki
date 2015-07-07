@@ -37,6 +37,9 @@ include  | Reserved for future use
 object   | Container for property definitions
 property | Key-Value assignment
 
+# Comments
+Comments may either be single-lined (using ```//``` as a prefix) or multi-lined (using ```/*``` for opening and ```*/``` for ending the comment. They may appear wherever an assignment or object expression may be positioned (thus they may **not** appear within arrays but **may** appear on the same line as another statement).
+
 # Value Types
 The following value types are available within property assignments:
 
@@ -67,3 +70,142 @@ Null values express the existence of a node (and thus shall not cause implementa
 
 ## String
 Strings are quoted values that **may include newlines** and any other character that can be expressed with the chosen file encoding.
+
+# Example File containing all elements
+```candle
+/*
+ * Copyright 2015 Johannes Donath <johannesd@torchmind.com>
+ * and other copyright owners as documented in the project's IP log.
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ * 	http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+property1 = "Test"
+property2 = 1234
+property3 = -1234
+property4 = 0xFF
+property5 = 1.23
+property6 = -1.23
+property7 = true
+property8 = false
+property9 = VALUE1
+property10 = ["Test 1", "Test 2", "Test 3"]
+property11 = [1, 2, 3, 4]
+property12 = [-1, -2, -3, -4]
+property13 = [0xA, 0xB, 0xC, 0xD]
+property14 = [1.1, 1.2, 1.3, 1.4]
+property15 = [true, false, true, false]
+property16 = [VALUE1, VALUE2, VALUE3, VALUE4]
+property17 = [
+        "Test 1",
+        "Test 2",
+        "Test 3",
+        "Test 4"
+]
+
+// Test Comment
+object1 {
+        property1 = "Test"
+        property2 = 1234
+        property3 = -1234
+        property4 = 0xFF
+        property5 = 1.23
+        property6 = -1.23
+        property7 = true
+        property8 = false
+        property9 = VALUE1
+        property10 = ["Test 1", "Test 2", "Test 3"]
+        property11 = [1, 2, 3, 4]
+        property12 = [-1, -2, -3, -4]
+        property13 = [0xA, 0xB, 0xC, 0xD]
+        property14 = [1.1, 1.2, 1.3, 1.4]
+        property15 = [true, false, true, false]
+        property17 = [
+                "Test 1",
+                "Test 2",
+                "Test 3",
+                "Test 4"
+        ]
+
+        child1 {
+                property1 = "Test"
+                property2 = 1234
+                property3 = -1234
+                property4 = 0xFF
+                property5 = 1.23
+                property6 = -1.23
+                property7 = true
+                property8 = false
+                property9 = VALUE1
+                property10 = ["Test 1", "Test 2", "Test 3"]
+                property11 = [1, 2, 3, 4]
+                property12 = [-1, -2, -3, -4]
+                property13 = [0xA, 0xB, 0xC, 0xD]
+                property14 = [1.1, 1.2, 1.3, 1.4]
+                property15 = [true, false, true, false]
+                property17 = [
+                        "Test 1",
+                        "Test 2",
+                        "Test 3",
+                        "Test 4"
+                ]
+
+                child1 {
+                        property1 = "Test"
+                        property2 = 1234
+                        property3 = -1234
+                        property4 = 0xFF
+                        property5 = 1.23
+                        property6 = -1.23
+                        property7 = true
+                        property8 = false
+                        property9 = VALUE1
+                        property10 = ["Test 1", "Test 2", "Test 3"]
+                        property11 = [1, 2, 3, 4]
+                        property12 = [-1, -2, -3, -4]
+                        property13 = [0xA, 0xB, 0xC, 0xD]
+                        property14 = [1.1, 1.2, 1.3, 1.4]
+                        property15 = [true, false, true, false]
+                        property17 = [
+                                "Test 1",
+                                "Test 2",
+                                "Test 3",
+                                "Test 4"
+                        ]
+                }
+        }
+
+        child2 {
+                property1 = "Test"
+                property2 = 1234
+                property3 = -1234
+                property4 = 0xFF
+                property5 = 1.23
+                property6 = -1.23
+                property7 = true
+                property8 = false
+                property9 = VALUE1
+                property10 = ["Test 1", "Test 2", "Test 3"]
+                property11 = [1, 2, 3, 4]
+                property12 = [-1, -2, -3, -4]
+                property13 = [0xA, 0xB, 0xC, 0xD]
+                property14 = [1.1, 1.2, 1.3, 1.4]
+                property15 = [true, false, true, false]
+                property17 = [
+                        "Test 1",
+                        "Test 2",
+                        "Test 3",
+                        "Test 4"
+                ]
+        }
+}
+```
