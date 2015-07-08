@@ -103,22 +103,30 @@ Sequence      | Purpose
  * limitations under the License.
  */
 property1 = "Test"
-property2 = 1234
-property3 = -1234
-property4 = 0xFF
-property5 = 1.23
-property6 = -1.23
-property7 = true
-property8 = false
-property9 = VALUE1
-property10 = ["Test 1", "Test 2", "Test 3"]
-property11 = [1, 2, 3, 4]
-property12 = [-1, -2, -3, -4]
-property13 = [0xA, 0xB, 0xC, 0xD]
-property14 = [1.1, 1.2, 1.3, 1.4]
-property15 = [true, false, true, false]
-property16 = [VALUE1, VALUE2, VALUE3, VALUE4]
-property17 = [
+property2 = "Test\"Test"
+property3 = "Test\\Test"
+property4 = "Test\bTest"
+property5 = "Test\fTest"
+property6 = "Test\nTest"
+property7 = "Test\rTest"
+property8 = "Test\tTest"
+property9 = "Test\u2764Test"
+property10 = 1234
+property11 = -1234
+property12 = 0xFF
+property13 = 1.23
+property14 = -1.23
+property15 = true
+property16 = false
+property17 = VALUE1
+property18 = ["Test 1", "Test 2", "Test 3"]
+property19 = [1, 2, 3, 4]
+property20 = [-1, -2, -3, -4]
+property21 = [0xA, 0xB, 0xC, 0xD]
+property22 = [1.1, 1.2, 1.3, 1.4]
+property23 = [true, false, true, false]
+property24 = [VALUE1, VALUE2, VALUE3, VALUE4]
+property25 = [
         "Test 1",
         "Test 2",
         "Test 3",
@@ -128,21 +136,30 @@ property17 = [
 // Test Comment
 object1 {
         property1 = "Test"
-        property2 = 1234
-        property3 = -1234
-        property4 = 0xFF
-        property5 = 1.23
-        property6 = -1.23
-        property7 = true
-        property8 = false
-        property9 = VALUE1
-        property10 = ["Test 1", "Test 2", "Test 3"]
-        property11 = [1, 2, 3, 4]
-        property12 = [-1, -2, -3, -4]
-        property13 = [0xA, 0xB, 0xC, 0xD]
-        property14 = [1.1, 1.2, 1.3, 1.4]
-        property15 = [true, false, true, false]
-        property17 = [
+        property2 = "Test\"Test"
+        property3 = "Test\\Test"
+        property4 = "Test\bTest"
+        property5 = "Test\fTest"
+        property6 = "Test\nTest"
+        property7 = "Test\rTest"
+        property8 = "Test\tTest"
+        property9 = "Test\u2764Test"
+        property10 = 1234
+        property11 = -1234
+        property12 = 0xFF
+        property13 = 1.23
+        property14 = -1.23
+        property15 = true
+        property16 = false
+        property17 = VALUE1
+        property18 = ["Test 1", "Test 2", "Test 3"]
+        property19 = [1, 2, 3, 4]
+        property20 = [-1, -2, -3, -4]
+        property21 = [0xA, 0xB, 0xC, 0xD]
+        property22 = [1.1, 1.2, 1.3, 1.4]
+        property23 = [true, false, true, false]
+        property24 = [VALUE1, VALUE2, VALUE3, VALUE4]
+        property25 = [
                 "Test 1",
                 "Test 2",
                 "Test 3",
@@ -151,21 +168,30 @@ object1 {
 
         child1 {
                 property1 = "Test"
-                property2 = 1234
-                property3 = -1234
-                property4 = 0xFF
-                property5 = 1.23
-                property6 = -1.23
-                property7 = true
-                property8 = false
-                property9 = VALUE1
-                property10 = ["Test 1", "Test 2", "Test 3"]
-                property11 = [1, 2, 3, 4]
-                property12 = [-1, -2, -3, -4]
-                property13 = [0xA, 0xB, 0xC, 0xD]
-                property14 = [1.1, 1.2, 1.3, 1.4]
-                property15 = [true, false, true, false]
-                property17 = [
+                property2 = "Test\"Test"
+                property3 = "Test\\Test"
+                property4 = "Test\bTest"
+                property5 = "Test\fTest"
+                property6 = "Test\nTest"
+                property7 = "Test\rTest"
+                property8 = "Test\tTest"
+                property9 = "Test\u2764Test"
+                property10 = 1234
+                property11 = -1234
+                property12 = 0xFF
+                property13 = 1.23
+                property14 = -1.23
+                property15 = true
+                property16 = false
+                property17 = VALUE1
+                property18 = ["Test 1", "Test 2", "Test 3"]
+                property19 = [1, 2, 3, 4]
+                property20 = [-1, -2, -3, -4]
+                property21 = [0xA, 0xB, 0xC, 0xD]
+                property22 = [1.1, 1.2, 1.3, 1.4]
+                property23 = [true, false, true, false]
+                property24 = [VALUE1, VALUE2, VALUE3, VALUE4]
+                property25 = [
                         "Test 1",
                         "Test 2",
                         "Test 3",
@@ -174,21 +200,30 @@ object1 {
 
                 child1 {
                         property1 = "Test"
-                        property2 = 1234
-                        property3 = -1234
-                        property4 = 0xFF
-                        property5 = 1.23
-                        property6 = -1.23
-                        property7 = true
-                        property8 = false
-                        property9 = VALUE1
-                        property10 = ["Test 1", "Test 2", "Test 3"]
-                        property11 = [1, 2, 3, 4]
-                        property12 = [-1, -2, -3, -4]
-                        property13 = [0xA, 0xB, 0xC, 0xD]
-                        property14 = [1.1, 1.2, 1.3, 1.4]
-                        property15 = [true, false, true, false]
-                        property17 = [
+                        property2 = "Test\"Test"
+                        property3 = "Test\\Test"
+                        property4 = "Test\bTest"
+                        property5 = "Test\fTest"
+                        property6 = "Test\nTest"
+                        property7 = "Test\rTest"
+                        property8 = "Test\tTest"
+                        property9 = "Test\u2764Test"
+                        property10 = 1234
+                        property11 = -1234
+                        property12 = 0xFF
+                        property13 = 1.23
+                        property14 = -1.23
+                        property15 = true
+                        property16 = false
+                        property17 = VALUE1
+                        property18 = ["Test 1", "Test 2", "Test 3"]
+                        property19 = [1, 2, 3, 4]
+                        property20 = [-1, -2, -3, -4]
+                        property21 = [0xA, 0xB, 0xC, 0xD]
+                        property22 = [1.1, 1.2, 1.3, 1.4]
+                        property23 = [true, false, true, false]
+                        property24 = [VALUE1, VALUE2, VALUE3, VALUE4]
+                        property25 = [
                                 "Test 1",
                                 "Test 2",
                                 "Test 3",
@@ -199,21 +234,30 @@ object1 {
 
         child2 {
                 property1 = "Test"
-                property2 = 1234
-                property3 = -1234
-                property4 = 0xFF
-                property5 = 1.23
-                property6 = -1.23
-                property7 = true
-                property8 = false
-                property9 = VALUE1
-                property10 = ["Test 1", "Test 2", "Test 3"]
-                property11 = [1, 2, 3, 4]
-                property12 = [-1, -2, -3, -4]
-                property13 = [0xA, 0xB, 0xC, 0xD]
-                property14 = [1.1, 1.2, 1.3, 1.4]
-                property15 = [true, false, true, false]
-                property17 = [
+                property2 = "Test\"Test"
+                property3 = "Test\\Test"
+                property4 = "Test\bTest"
+                property5 = "Test\fTest"
+                property6 = "Test\nTest"
+                property7 = "Test\rTest"
+                property8 = "Test\tTest"
+                property9 = "Test\u2764Test"
+                property10 = 1234
+                property11 = -1234
+                property12 = 0xFF
+                property13 = 1.23
+                property14 = -1.23
+                property15 = true
+                property16 = false
+                property17 = VALUE1
+                property18 = ["Test 1", "Test 2", "Test 3"]
+                property19 = [1, 2, 3, 4]
+                property20 = [-1, -2, -3, -4]
+                property21 = [0xA, 0xB, 0xC, 0xD]
+                property22 = [1.1, 1.2, 1.3, 1.4]
+                property23 = [true, false, true, false]
+                property24 = [VALUE1, VALUE2, VALUE3, VALUE4]
+                property25 = [
                         "Test 1",
                         "Test 2",
                         "Test 3",
