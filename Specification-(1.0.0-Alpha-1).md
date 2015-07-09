@@ -4,9 +4,10 @@ This page documents the Candle file format specification in version **1.0.0 Alph
 The following keywords have been reserved to ensure current elements and future additions are protected against accidental use by the lexer:
 
 Keyword  | Intended Purpose
--------- | -----------------------------------------
+-------- | --------------------------------------------------
 0x       | Hexadecimal integer prefix
 copy     | Reserved for future use
+default  | Definition of the default (version specific) value
 false    | Boolean value 0
 include  | Reserved for future use
 null     | Definition of empty (but existing) values
