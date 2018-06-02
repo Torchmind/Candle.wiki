@@ -75,3 +75,68 @@ propertyB {
   }
 }
 ```
+
+# Test File
+
+```candle
+property1 = [false, true, true]
+property2 = [VAL_TEST1, VAL_TEST2, VAL_TEST3]
+property3 = [42.1, 21.5, 23.2]
+property4 = [42, 21, 15]
+property5 = ["Test 1", "Test 2", "Test 3"]
+
+property6 = false
+property7 = VAL_TEST1
+property8 = 42.1
+property9 = 42
+property10 = "I \t\u2764\t Bread"
+property11 = "Multi\r\nLine\nProperty"
+property12 = "Multi Line
+ Property"
+
+property13 = "Test 1"; property14 = "Test 2";
+property15 = "Test 3"; property16 = "Test 4"
+property16 = "Test 5"
+
+object1 {
+  property1 = [false, true, true]
+  property2 = [VAL_TEST1, VAL_TEST2, VAL_TEST3]
+  property3 = [42.1, 21.5, 23.2]
+  property4 = [42, 21, 15]
+  property5 = ["Test 1", "Test 2", "Test 3"]
+
+  property6 = false
+  property7 = VAL_TEST1
+  property8 = 42.1
+  property9 = 42
+  property10 = "I \t\u2764\t Bread"
+  property11 = "Multi\r\nLine\nProperty"
+  property12 = "Multi Line
+ Property"
+
+  property13 = "Test 1"; property14 = "Test 2";
+  property15 = "Test 3"; property16 = "Test 4"
+  property16 = "Test 5"
+
+  object1 {
+    property1 = [false, true, true]
+    property2 = [VAL_TEST1, VAL_TEST2, VAL_TEST3]
+    property3 = [42.1, 21.5, 23.2]
+    property4 = [42, 21, 15]
+    property5 = ["Test 1", "Test 2", "Test 3"]
+
+    property6 = false
+    property7 = VAL_TEST1
+    property8 = 42.1
+    property9 = 42
+    property10 = "I \t\u2764\t Bread"
+    property11 = "Multi\r\nLine\nProperty"
+    property12 = "Multi Line
+   Property"
+
+    property13 = "Test 1"; property14 = "Test 2";
+    property15 = "Test 3"; property16 = "Test 4"
+    property16 = "Test 5"
+  }
+}
+```
