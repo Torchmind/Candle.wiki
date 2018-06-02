@@ -60,7 +60,7 @@ Objects may be nested near infinitely (where the limit depends on memory availab
 
 Inclusions behave exactly as if the contents of the included file was present at the location of the include (e.g. similarly to pre-processor definitions).
 
-Semicolons are entirely optional and may be used to specify multiple properties on a single line if desired.
+Semicolons are entirely optional and may be used to specify multiple properties on a single line if desired. Omitted properties are considered equal to null (or the respective equivalent for the target type).
 
 ```candle
 propertyA = "valueA"
