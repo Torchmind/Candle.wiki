@@ -44,3 +44,34 @@ This page documents the Candle file format specification of version **1.0**. If 
 | float   | Floating point value           | `42.05`      | `null` converts to zero in mapper                  |
 | integer | Numeric value                  | `42`         | `null` converts to zero in mapper                  |
 | string  |                                | `I am bread` |                                                    |
+
+# Escape Sequences
+
+| Sequence | Description                  | Notes |
+| -------- | ---------------------------- | ----- |
+| `\n`     | Newline Character            |       |
+| `\r`     | Carriage Return Character    |       |
+| `\t`     | Horizontal Tab Character     |       |
+| `\uXXXX` | Unicode Character            |       |
+
+# Structure
+
+Objects may be nested near infinitely (where the limit depends on memory availability and the desired object format). Each respective object within the tree may contain exactly one instance of a given property. If multiple values are present, the last value within the file shall override any previous definitions.
+
+Inclusions behave exactly as if the contents of the included file was present at the location of the include (e.g. similarly to pre-processor definitions).
+
+Semicolons are entirely optional and may be used to specify multiple properties on a single line if desired.
+
+```candle
+propertyA = "valueA"
+
+propertyB {
+  propertyA = "valueA"
+  
+  propertyB {
+    propertyA = "valueA"
+
+    propertyB { ... }
+  }
+}
+```
